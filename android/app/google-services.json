@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "760116338388",
+    "project_id": "skillforge1-c6433",
+    "storage_bucket": "skillforge1-c6433.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:760116338388:android:eacb14515b296a71b92541",
+        "android_client_info": {
+          "package_name": "com.usharama.scantoseek"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "760116338388-1kgbv5gl6fdicm29cvj0d9btu8jkf4u5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC4utfql94TJHgHV40QeFG5p0c1RgXo4ek"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "760116338388-1kgbv5gl6fdicm29cvj0d9btu8jkf4u5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
